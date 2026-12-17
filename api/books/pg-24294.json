@@ -1,0 +1,29 @@
+{
+  "id": "pg-24294",
+  "title": "警悟钟",
+  "author": "云阳嗤嗤道人",
+  "description": "《警悟钟》，清代云阳嗤嗤道人著，文学类公版文献。第一回 伴光头秃奴受累一般父娘生，偏我光又秃。……",
+  "cover": "/assets/images/books/pg-24294.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "小说",
+    "清代"
+  ],
+  "category": "文学",
+  "year": "清代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《警悟钟》正文：第一回 伴光头秃奴受累一般父娘生，偏我光又秃。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12547
+}

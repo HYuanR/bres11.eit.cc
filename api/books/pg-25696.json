@@ -1,0 +1,29 @@
+{
+  "id": "pg-25696",
+  "title": "抱朴子",
+  "author": "葛洪",
+  "description": "《抱朴子》，魏晋葛洪著，哲学类公版文献。「 抱朴子曰：命之修短，实由所值，受气结胎，各有星宿。……",
+  "cover": "/assets/images/books/pg-25696.webp",
+  "tags": [
+    "公版",
+    "哲学",
+    "道家",
+    "魏晋"
+  ],
+  "category": "哲学",
+  "year": "魏晋",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《抱朴子》正文：「 抱朴子曰：命之修短，实由所值，受气结胎，各有星宿。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12532
+}

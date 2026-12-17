@@ -1,0 +1,29 @@
+{
+  "id": "pg-25271",
+  "title": "朝花夕拾",
+  "author": "鲁迅",
+  "description": "《朝花夕拾》，近现代鲁迅著，文学类公版文献。我常想在纷扰中寻出一点闲静来，然而委实不容易。……",
+  "cover": "/assets/images/books/pg-25271.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "散文",
+    "现代文学"
+  ],
+  "category": "文学",
+  "year": "近现代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《朝花夕拾》正文：我常想在纷扰中寻出一点闲静来，然而委实不容易。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12534
+}

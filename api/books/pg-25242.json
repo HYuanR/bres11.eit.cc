@@ -1,0 +1,29 @@
+{
+  "id": "pg-25242",
+  "title": "野草",
+  "author": "鲁迅",
+  "description": "《野草》，近现代鲁迅著，文学类公版文献。当我沉默著的时候，我觉得充实；我将开口，同时感到空虚。……",
+  "cover": "/assets/images/books/pg-25242.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "散文诗",
+    "现代文学"
+  ],
+  "category": "文学",
+  "year": "近现代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《野草》正文：当我沉默著的时候，我觉得充实；我将开口，同时感到空虚。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12562
+}

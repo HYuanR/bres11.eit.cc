@@ -1,0 +1,29 @@
+{
+  "id": "pg-27166",
+  "title": "呐喊",
+  "author": "鲁迅",
+  "description": "《呐喊》，近现代鲁迅著，文学类公版文献。我在年青时候也曾经做过许多梦，后来大半忘却了，但自己也并不以为可惜。……",
+  "cover": "/assets/images/books/pg-27166.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "小说",
+    "现代文学"
+  ],
+  "category": "文学",
+  "year": "近现代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《呐喊》正文：我在年青时候也曾经做过许多梦，后来大半忘却了，但自己也并不以为可惜。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12553
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pg-25251",
+  "title": "八段锦",
+  "author": "醒世居士",
+  "description": "《八段锦》，明代醒世居士著，文学类公版文献。第一段 惩贪色 好才郎贪色破钞 犯色戒鬼磨悔心……",
+  "cover": "/assets/images/books/pg-25251.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "小说",
+    "明代"
+  ],
+  "category": "文学",
+  "year": "明代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《八段锦》正文：第一段 惩贪色 好才郎贪色破钞 犯色戒鬼磨悔心……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12531
+}

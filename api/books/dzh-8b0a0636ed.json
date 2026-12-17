@@ -1,0 +1,393 @@
+{
+  "id": "dzh-8b0a0636ed",
+  "title": "宋会要辑稿",
+  "author": "徐松",
+  "description": "《宋会要辑稿》为清代徐松辑录的宋代会要文献汇编，保存了大量宋代典章制度与史事资料。",
+  "cover": "/assets/images/books/dzh-8b0a0636ed.webp",
+  "tags": [
+    "古籍",
+    "史部",
+    "政书",
+    "历史"
+  ],
+  "category": "历史",
+  "year": "清代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "第 1 部分",
+      "description": "僖祖立道肇基积德起功懿文宪武睿和至孝皇帝，讳朓，汉京兆尹广汉之后。",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "02",
+      "title": "第 2 部分",
+      "description": "《宋会要辑稿》第 2 部分。",
+      "number": "2",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "03",
+      "title": "第 3 部分",
+      "description": "《宋会要辑稿》第 3 部分。",
+      "number": "3",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "04",
+      "title": "第 4 部分",
+      "description": "《宋会要辑稿》第 4 部分。",
+      "number": "4",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "05",
+      "title": "第 5 部分",
+      "description": "《宋会要辑稿》第 5 部分。",
+      "number": "5",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "06",
+      "title": "第 6 部分",
+      "description": "《宋会要辑稿》第 6 部分。",
+      "number": "6",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "07",
+      "title": "第 7 部分",
+      "description": "《宋会要辑稿》第 7 部分。",
+      "number": "7",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "08",
+      "title": "第 8 部分",
+      "description": "《宋会要辑稿》第 8 部分。",
+      "number": "8",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "09",
+      "title": "第 9 部分",
+      "description": "《宋会要辑稿》第 9 部分。",
+      "number": "9",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "10",
+      "title": "第 10 部分",
+      "description": "《宋会要辑稿》第 10 部分。",
+      "number": "10",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "11",
+      "title": "第 11 部分",
+      "description": "《宋会要辑稿》第 11 部分。",
+      "number": "11",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "12",
+      "title": "第 12 部分",
+      "description": "《宋会要辑稿》第 12 部分。",
+      "number": "12",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "13",
+      "title": "第 13 部分",
+      "description": "《宋会要辑稿》第 13 部分。",
+      "number": "13",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "14",
+      "title": "第 14 部分",
+      "description": "《宋会要辑稿》第 14 部分。",
+      "number": "14",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "15",
+      "title": "第 15 部分",
+      "description": "《宋会要辑稿》第 15 部分。",
+      "number": "15",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "16",
+      "title": "第 16 部分",
+      "description": "《宋会要辑稿》第 16 部分。",
+      "number": "16",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "17",
+      "title": "第 17 部分",
+      "description": "《宋会要辑稿》第 17 部分。",
+      "number": "17",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "18",
+      "title": "第 18 部分",
+      "description": "《宋会要辑稿》第 18 部分。",
+      "number": "18",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "19",
+      "title": "第 19 部分",
+      "description": "《宋会要辑稿》第 19 部分。",
+      "number": "19",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "20",
+      "title": "第 20 部分",
+      "description": "《宋会要辑稿》第 20 部分。",
+      "number": "20",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "21",
+      "title": "第 21 部分",
+      "description": "《宋会要辑稿》第 21 部分。",
+      "number": "21",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "22",
+      "title": "第 22 部分",
+      "description": "《宋会要辑稿》第 22 部分。",
+      "number": "22",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "23",
+      "title": "第 23 部分",
+      "description": "《宋会要辑稿》第 23 部分。",
+      "number": "23",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "24",
+      "title": "第 24 部分",
+      "description": "《宋会要辑稿》第 24 部分。",
+      "number": "24",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "25",
+      "title": "第 25 部分",
+      "description": "《宋会要辑稿》第 25 部分。",
+      "number": "25",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "26",
+      "title": "第 26 部分",
+      "description": "《宋会要辑稿》第 26 部分。",
+      "number": "26",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "27",
+      "title": "第 27 部分",
+      "description": "《宋会要辑稿》第 27 部分。",
+      "number": "27",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "28",
+      "title": "第 28 部分",
+      "description": "《宋会要辑稿》第 28 部分。",
+      "number": "28",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "29",
+      "title": "第 29 部分",
+      "description": "《宋会要辑稿》第 29 部分。",
+      "number": "29",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "30",
+      "title": "第 30 部分",
+      "description": "《宋会要辑稿》第 30 部分。",
+      "number": "30",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "31",
+      "title": "第 31 部分",
+      "description": "《宋会要辑稿》第 31 部分。",
+      "number": "31",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "32",
+      "title": "第 32 部分",
+      "description": "《宋会要辑稿》第 32 部分。",
+      "number": "32",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "33",
+      "title": "第 33 部分",
+      "description": "《宋会要辑稿》第 33 部分。",
+      "number": "33",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "34",
+      "title": "第 34 部分",
+      "description": "《宋会要辑稿》第 34 部分。",
+      "number": "34",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "35",
+      "title": "第 35 部分",
+      "description": "《宋会要辑稿》第 35 部分。",
+      "number": "35",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "36",
+      "title": "第 36 部分",
+      "description": "《宋会要辑稿》第 36 部分。",
+      "number": "36",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "37",
+      "title": "第 37 部分",
+      "description": "《宋会要辑稿》第 37 部分。",
+      "number": "37",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "38",
+      "title": "第 38 部分",
+      "description": "《宋会要辑稿》第 38 部分。",
+      "number": "38",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "39",
+      "title": "第 39 部分",
+      "description": "《宋会要辑稿》第 39 部分。",
+      "number": "39",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "40",
+      "title": "第 40 部分",
+      "description": "《宋会要辑稿》第 40 部分。",
+      "number": "40",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "41",
+      "title": "第 41 部分",
+      "description": "《宋会要辑稿》第 41 部分。",
+      "number": "41",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "42",
+      "title": "第 42 部分",
+      "description": "《宋会要辑稿》第 42 部分。",
+      "number": "42",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "43",
+      "title": "第 43 部分",
+      "description": "《宋会要辑稿》第 43 部分。",
+      "number": "43",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "44",
+      "title": "第 44 部分",
+      "description": "《宋会要辑稿》第 44 部分。",
+      "number": "44",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "45",
+      "title": "第 45 部分",
+      "description": "《宋会要辑稿》第 45 部分。",
+      "number": "45",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "46",
+      "title": "第 46 部分",
+      "description": "《宋会要辑稿》第 46 部分。",
+      "number": "46",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "47",
+      "title": "第 47 部分",
+      "description": "《宋会要辑稿》第 47 部分。",
+      "number": "47",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "48",
+      "title": "第 48 部分",
+      "description": "《宋会要辑稿》第 48 部分。",
+      "number": "48",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "49",
+      "title": "第 49 部分",
+      "description": "《宋会要辑稿》第 49 部分。",
+      "number": "49",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "50",
+      "title": "第 50 部分",
+      "description": "《宋会要辑稿》第 50 部分。",
+      "number": "50",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "51",
+      "title": "第 51 部分",
+      "description": "《宋会要辑稿》第 51 部分。",
+      "number": "51",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "52",
+      "title": "第 52 部分",
+      "description": "《宋会要辑稿》第 52 部分。",
+      "number": "52",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "53",
+      "title": "第 53 部分",
+      "description": "《宋会要辑稿》第 53 部分。",
+      "number": "53",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12526,
+  "authorRole": "辑"
+}

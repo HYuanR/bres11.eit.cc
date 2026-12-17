@@ -1,0 +1,29 @@
+{
+  "id": "pg-25414",
+  "title": "列仙传",
+  "author": "刘向",
+  "description": "《列仙传》，汉代刘向著，文学类公版文献。赤松子者，神农时雨师也。……",
+  "cover": "/assets/images/books/pg-25414.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "志怪",
+    "汉代"
+  ],
+  "category": "文学",
+  "year": "汉代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《列仙传》正文：赤松子者，神农时雨师也。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12551
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pg-23878",
+  "title": "人间乐",
+  "author": "天花藏主人",
+  "description": "《人间乐》，清代天花藏主人著，文学类公版文献。诗云：从来积德可回天，燕燕于飞乐有年。……",
+  "cover": "/assets/images/books/pg-23878.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "小说",
+    "清代"
+  ],
+  "category": "文学",
+  "year": "清代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《人间乐》正文：诗云：从来积德可回天，燕燕于飞乐有年。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12557
+}

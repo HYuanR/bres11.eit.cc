@@ -1,0 +1,29 @@
+{
+  "id": "pg-30460",
+  "title": "出师表",
+  "author": "诸葛亮",
+  "description": "《出师表》，三国诸葛亮著，文学类公版文献。臣亮言：先帝创业未半而中道崩殂。……",
+  "cover": "/assets/images/books/pg-30460.webp",
+  "tags": [
+    "公版",
+    "文学",
+    "散文",
+    "三国"
+  ],
+  "category": "文学",
+  "year": "三国",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《出师表》正文：臣亮言：先帝创业未半而中道崩殂。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12536
+}

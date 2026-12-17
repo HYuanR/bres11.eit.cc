@@ -1,0 +1,869 @@
+{
+  "id": "dzh-34e0bc0d2d",
+  "title": "御定佩文韵府",
+  "author": "张玉书",
+  "description": "《御定佩文韵府》为清代张玉书等奉敕编纂的韵书辞典，按韵部编排词语典故，供诗文写作检寻。",
+  "cover": "/assets/images/books/dzh-34e0bc0d2d.webp",
+  "tags": [
+    "古籍",
+    "诸子",
+    "类书",
+    "哲学"
+  ],
+  "category": "哲学",
+  "year": "清代",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "第 1 部分",
+      "description": "朕万几在御日昃宵分未遑自逸时当燕闲不辍问学群经子史诵其文而晰其义矣以至百家之书凡可以禆世教励民风者修眀补正防使阙遗尝谓韵府群玉五车韵瑞诸书事系于字字统于韵稽古者近而取之约而能博是书之作……",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "02",
+      "title": "第 2 部分",
+      "description": "《御定佩文韵府》第 2 部分。",
+      "number": "2",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "03",
+      "title": "第 3 部分",
+      "description": "《御定佩文韵府》第 3 部分。",
+      "number": "3",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "04",
+      "title": "第 4 部分",
+      "description": "《御定佩文韵府》第 4 部分。",
+      "number": "4",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "05",
+      "title": "第 5 部分",
+      "description": "《御定佩文韵府》第 5 部分。",
+      "number": "5",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "06",
+      "title": "第 6 部分",
+      "description": "《御定佩文韵府》第 6 部分。",
+      "number": "6",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "07",
+      "title": "第 7 部分",
+      "description": "《御定佩文韵府》第 7 部分。",
+      "number": "7",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "08",
+      "title": "第 8 部分",
+      "description": "《御定佩文韵府》第 8 部分。",
+      "number": "8",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "09",
+      "title": "第 9 部分",
+      "description": "《御定佩文韵府》第 9 部分。",
+      "number": "9",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "10",
+      "title": "第 10 部分",
+      "description": "《御定佩文韵府》第 10 部分。",
+      "number": "10",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "11",
+      "title": "第 11 部分",
+      "description": "《御定佩文韵府》第 11 部分。",
+      "number": "11",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "12",
+      "title": "第 12 部分",
+      "description": "《御定佩文韵府》第 12 部分。",
+      "number": "12",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "13",
+      "title": "第 13 部分",
+      "description": "《御定佩文韵府》第 13 部分。",
+      "number": "13",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "14",
+      "title": "第 14 部分",
+      "description": "《御定佩文韵府》第 14 部分。",
+      "number": "14",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "15",
+      "title": "第 15 部分",
+      "description": "《御定佩文韵府》第 15 部分。",
+      "number": "15",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "16",
+      "title": "第 16 部分",
+      "description": "《御定佩文韵府》第 16 部分。",
+      "number": "16",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "17",
+      "title": "第 17 部分",
+      "description": "《御定佩文韵府》第 17 部分。",
+      "number": "17",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "18",
+      "title": "第 18 部分",
+      "description": "《御定佩文韵府》第 18 部分。",
+      "number": "18",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "19",
+      "title": "第 19 部分",
+      "description": "《御定佩文韵府》第 19 部分。",
+      "number": "19",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "20",
+      "title": "第 20 部分",
+      "description": "《御定佩文韵府》第 20 部分。",
+      "number": "20",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "21",
+      "title": "第 21 部分",
+      "description": "《御定佩文韵府》第 21 部分。",
+      "number": "21",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "22",
+      "title": "第 22 部分",
+      "description": "《御定佩文韵府》第 22 部分。",
+      "number": "22",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "23",
+      "title": "第 23 部分",
+      "description": "《御定佩文韵府》第 23 部分。",
+      "number": "23",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "24",
+      "title": "第 24 部分",
+      "description": "《御定佩文韵府》第 24 部分。",
+      "number": "24",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "25",
+      "title": "第 25 部分",
+      "description": "《御定佩文韵府》第 25 部分。",
+      "number": "25",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "26",
+      "title": "第 26 部分",
+      "description": "《御定佩文韵府》第 26 部分。",
+      "number": "26",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "27",
+      "title": "第 27 部分",
+      "description": "《御定佩文韵府》第 27 部分。",
+      "number": "27",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "28",
+      "title": "第 28 部分",
+      "description": "《御定佩文韵府》第 28 部分。",
+      "number": "28",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "29",
+      "title": "第 29 部分",
+      "description": "《御定佩文韵府》第 29 部分。",
+      "number": "29",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "30",
+      "title": "第 30 部分",
+      "description": "《御定佩文韵府》第 30 部分。",
+      "number": "30",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "31",
+      "title": "第 31 部分",
+      "description": "《御定佩文韵府》第 31 部分。",
+      "number": "31",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "32",
+      "title": "第 32 部分",
+      "description": "《御定佩文韵府》第 32 部分。",
+      "number": "32",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "33",
+      "title": "第 33 部分",
+      "description": "《御定佩文韵府》第 33 部分。",
+      "number": "33",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "34",
+      "title": "第 34 部分",
+      "description": "《御定佩文韵府》第 34 部分。",
+      "number": "34",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "35",
+      "title": "第 35 部分",
+      "description": "《御定佩文韵府》第 35 部分。",
+      "number": "35",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "36",
+      "title": "第 36 部分",
+      "description": "《御定佩文韵府》第 36 部分。",
+      "number": "36",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "37",
+      "title": "第 37 部分",
+      "description": "《御定佩文韵府》第 37 部分。",
+      "number": "37",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "38",
+      "title": "第 38 部分",
+      "description": "《御定佩文韵府》第 38 部分。",
+      "number": "38",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "39",
+      "title": "第 39 部分",
+      "description": "《御定佩文韵府》第 39 部分。",
+      "number": "39",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "40",
+      "title": "第 40 部分",
+      "description": "《御定佩文韵府》第 40 部分。",
+      "number": "40",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "41",
+      "title": "第 41 部分",
+      "description": "《御定佩文韵府》第 41 部分。",
+      "number": "41",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "42",
+      "title": "第 42 部分",
+      "description": "《御定佩文韵府》第 42 部分。",
+      "number": "42",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "43",
+      "title": "第 43 部分",
+      "description": "《御定佩文韵府》第 43 部分。",
+      "number": "43",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "44",
+      "title": "第 44 部分",
+      "description": "《御定佩文韵府》第 44 部分。",
+      "number": "44",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "45",
+      "title": "第 45 部分",
+      "description": "《御定佩文韵府》第 45 部分。",
+      "number": "45",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "46",
+      "title": "第 46 部分",
+      "description": "《御定佩文韵府》第 46 部分。",
+      "number": "46",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "47",
+      "title": "第 47 部分",
+      "description": "《御定佩文韵府》第 47 部分。",
+      "number": "47",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "48",
+      "title": "第 48 部分",
+      "description": "《御定佩文韵府》第 48 部分。",
+      "number": "48",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "49",
+      "title": "第 49 部分",
+      "description": "《御定佩文韵府》第 49 部分。",
+      "number": "49",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "50",
+      "title": "第 50 部分",
+      "description": "《御定佩文韵府》第 50 部分。",
+      "number": "50",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "51",
+      "title": "第 51 部分",
+      "description": "《御定佩文韵府》第 51 部分。",
+      "number": "51",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "52",
+      "title": "第 52 部分",
+      "description": "《御定佩文韵府》第 52 部分。",
+      "number": "52",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "53",
+      "title": "第 53 部分",
+      "description": "《御定佩文韵府》第 53 部分。",
+      "number": "53",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "54",
+      "title": "第 54 部分",
+      "description": "《御定佩文韵府》第 54 部分。",
+      "number": "54",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "55",
+      "title": "第 55 部分",
+      "description": "《御定佩文韵府》第 55 部分。",
+      "number": "55",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "56",
+      "title": "第 56 部分",
+      "description": "《御定佩文韵府》第 56 部分。",
+      "number": "56",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "57",
+      "title": "第 57 部分",
+      "description": "《御定佩文韵府》第 57 部分。",
+      "number": "57",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "58",
+      "title": "第 58 部分",
+      "description": "《御定佩文韵府》第 58 部分。",
+      "number": "58",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "59",
+      "title": "第 59 部分",
+      "description": "《御定佩文韵府》第 59 部分。",
+      "number": "59",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "60",
+      "title": "第 60 部分",
+      "description": "《御定佩文韵府》第 60 部分。",
+      "number": "60",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "61",
+      "title": "第 61 部分",
+      "description": "《御定佩文韵府》第 61 部分。",
+      "number": "61",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "62",
+      "title": "第 62 部分",
+      "description": "《御定佩文韵府》第 62 部分。",
+      "number": "62",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "63",
+      "title": "第 63 部分",
+      "description": "《御定佩文韵府》第 63 部分。",
+      "number": "63",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "64",
+      "title": "第 64 部分",
+      "description": "《御定佩文韵府》第 64 部分。",
+      "number": "64",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "65",
+      "title": "第 65 部分",
+      "description": "《御定佩文韵府》第 65 部分。",
+      "number": "65",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "66",
+      "title": "第 66 部分",
+      "description": "《御定佩文韵府》第 66 部分。",
+      "number": "66",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "67",
+      "title": "第 67 部分",
+      "description": "《御定佩文韵府》第 67 部分。",
+      "number": "67",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "68",
+      "title": "第 68 部分",
+      "description": "《御定佩文韵府》第 68 部分。",
+      "number": "68",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "69",
+      "title": "第 69 部分",
+      "description": "《御定佩文韵府》第 69 部分。",
+      "number": "69",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "70",
+      "title": "第 70 部分",
+      "description": "《御定佩文韵府》第 70 部分。",
+      "number": "70",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "71",
+      "title": "第 71 部分",
+      "description": "《御定佩文韵府》第 71 部分。",
+      "number": "71",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "72",
+      "title": "第 72 部分",
+      "description": "《御定佩文韵府》第 72 部分。",
+      "number": "72",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "73",
+      "title": "第 73 部分",
+      "description": "《御定佩文韵府》第 73 部分。",
+      "number": "73",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "74",
+      "title": "第 74 部分",
+      "description": "《御定佩文韵府》第 74 部分。",
+      "number": "74",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "75",
+      "title": "第 75 部分",
+      "description": "《御定佩文韵府》第 75 部分。",
+      "number": "75",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "76",
+      "title": "第 76 部分",
+      "description": "《御定佩文韵府》第 76 部分。",
+      "number": "76",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "77",
+      "title": "第 77 部分",
+      "description": "《御定佩文韵府》第 77 部分。",
+      "number": "77",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "78",
+      "title": "第 78 部分",
+      "description": "《御定佩文韵府》第 78 部分。",
+      "number": "78",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "79",
+      "title": "第 79 部分",
+      "description": "《御定佩文韵府》第 79 部分。",
+      "number": "79",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "80",
+      "title": "第 80 部分",
+      "description": "《御定佩文韵府》第 80 部分。",
+      "number": "80",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "81",
+      "title": "第 81 部分",
+      "description": "《御定佩文韵府》第 81 部分。",
+      "number": "81",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "82",
+      "title": "第 82 部分",
+      "description": "《御定佩文韵府》第 82 部分。",
+      "number": "82",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "83",
+      "title": "第 83 部分",
+      "description": "《御定佩文韵府》第 83 部分。",
+      "number": "83",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "84",
+      "title": "第 84 部分",
+      "description": "《御定佩文韵府》第 84 部分。",
+      "number": "84",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "85",
+      "title": "第 85 部分",
+      "description": "《御定佩文韵府》第 85 部分。",
+      "number": "85",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "86",
+      "title": "第 86 部分",
+      "description": "《御定佩文韵府》第 86 部分。",
+      "number": "86",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "87",
+      "title": "第 87 部分",
+      "description": "《御定佩文韵府》第 87 部分。",
+      "number": "87",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "88",
+      "title": "第 88 部分",
+      "description": "《御定佩文韵府》第 88 部分。",
+      "number": "88",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "89",
+      "title": "第 89 部分",
+      "description": "《御定佩文韵府》第 89 部分。",
+      "number": "89",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "90",
+      "title": "第 90 部分",
+      "description": "《御定佩文韵府》第 90 部分。",
+      "number": "90",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "91",
+      "title": "第 91 部分",
+      "description": "《御定佩文韵府》第 91 部分。",
+      "number": "91",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "92",
+      "title": "第 92 部分",
+      "description": "《御定佩文韵府》第 92 部分。",
+      "number": "92",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "93",
+      "title": "第 93 部分",
+      "description": "《御定佩文韵府》第 93 部分。",
+      "number": "93",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "94",
+      "title": "第 94 部分",
+      "description": "《御定佩文韵府》第 94 部分。",
+      "number": "94",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "95",
+      "title": "第 95 部分",
+      "description": "《御定佩文韵府》第 95 部分。",
+      "number": "95",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "96",
+      "title": "第 96 部分",
+      "description": "《御定佩文韵府》第 96 部分。",
+      "number": "96",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "97",
+      "title": "第 97 部分",
+      "description": "《御定佩文韵府》第 97 部分。",
+      "number": "97",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "98",
+      "title": "第 98 部分",
+      "description": "《御定佩文韵府》第 98 部分。",
+      "number": "98",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "99",
+      "title": "第 99 部分",
+      "description": "《御定佩文韵府》第 99 部分。",
+      "number": "99",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "100",
+      "title": "第 100 部分",
+      "description": "《御定佩文韵府》第 100 部分。",
+      "number": "100",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "101",
+      "title": "第 101 部分",
+      "description": "《御定佩文韵府》第 101 部分。",
+      "number": "101",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "102",
+      "title": "第 102 部分",
+      "description": "《御定佩文韵府》第 102 部分。",
+      "number": "102",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "103",
+      "title": "第 103 部分",
+      "description": "《御定佩文韵府》第 103 部分。",
+      "number": "103",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "104",
+      "title": "第 104 部分",
+      "description": "《御定佩文韵府》第 104 部分。",
+      "number": "104",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "105",
+      "title": "第 105 部分",
+      "description": "《御定佩文韵府》第 105 部分。",
+      "number": "105",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "106",
+      "title": "第 106 部分",
+      "description": "《御定佩文韵府》第 106 部分。",
+      "number": "106",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "107",
+      "title": "第 107 部分",
+      "description": "《御定佩文韵府》第 107 部分。",
+      "number": "107",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "108",
+      "title": "第 108 部分",
+      "description": "《御定佩文韵府》第 108 部分。",
+      "number": "108",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "109",
+      "title": "第 109 部分",
+      "description": "《御定佩文韵府》第 109 部分。",
+      "number": "109",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "110",
+      "title": "第 110 部分",
+      "description": "《御定佩文韵府》第 110 部分。",
+      "number": "110",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "111",
+      "title": "第 111 部分",
+      "description": "《御定佩文韵府》第 111 部分。",
+      "number": "111",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "112",
+      "title": "第 112 部分",
+      "description": "《御定佩文韵府》第 112 部分。",
+      "number": "112",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "113",
+      "title": "第 113 部分",
+      "description": "《御定佩文韵府》第 113 部分。",
+      "number": "113",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "114",
+      "title": "第 114 部分",
+      "description": "《御定佩文韵府》第 114 部分。",
+      "number": "114",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "115",
+      "title": "第 115 部分",
+      "description": "《御定佩文韵府》第 115 部分。",
+      "number": "115",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "116",
+      "title": "第 116 部分",
+      "description": "《御定佩文韵府》第 116 部分。",
+      "number": "116",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "117",
+      "title": "第 117 部分",
+      "description": "《御定佩文韵府》第 117 部分。",
+      "number": "117",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "118",
+      "title": "第 118 部分",
+      "description": "《御定佩文韵府》第 118 部分。",
+      "number": "118",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "119",
+      "title": "第 119 部分",
+      "description": "《御定佩文韵府》第 119 部分。",
+      "number": "119",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "120",
+      "title": "第 120 部分",
+      "description": "《御定佩文韵府》第 120 部分。",
+      "number": "120",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "121",
+      "title": "第 121 部分",
+      "description": "《御定佩文韵府》第 121 部分。",
+      "number": "121",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12527,
+  "authorRole": "编"
+}

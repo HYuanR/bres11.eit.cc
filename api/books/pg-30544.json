@@ -1,0 +1,29 @@
+{
+  "id": "pg-30544",
+  "title": "五孝传",
+  "author": "陶潜",
+  "description": "《五孝传》，魏晋陶潜著，历史类公版文献。虞舜、夏禹、殷高宗、周文王。……",
+  "cover": "/assets/images/books/pg-30544.webp",
+  "tags": [
+    "公版",
+    "历史",
+    "传记",
+    "魏晋"
+  ],
+  "category": "历史",
+  "year": "魏晋",
+  "language": "zh-CN",
+  "updatedAt": "2026-12-18",
+  "highlights": [],
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "正文",
+      "description": "《五孝传》正文：虞舜、夏禹、殷高宗、周文王。……",
+      "label": "全文",
+      "number": "1",
+      "updatedAt": "2026-12-18"
+    }
+  ],
+  "order": 12561
+}
